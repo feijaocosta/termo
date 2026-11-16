@@ -1,14 +1,56 @@
-<html>
-
+<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
-<title>Termo</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080b16">
+    <meta name="description" content="Descubra a palavra em cinco tentativas no Termo, um desafio de palavras com visual futurista.">
+    <title>TERMO // Desafio de palavras</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <div id="jogo">
+    <main class="shell">
+        <header class="topbar" aria-label="Identificação do jogo">
+            <a class="brand" href="#inicio" aria-label="Termo, início">
+                <span class="brand-mark" aria-hidden="true">T</span>
+                <span>TERMO<span class="brand-slash">//</span></span>
+            </a>
+            <span class="system-status"><span class="status-light" aria-hidden="true"></span> SISTEMA ONLINE</span>
+        </header>
 
-    </div>
+        <section class="intro" id="inicio" aria-labelledby="page-title">
+            <p class="eyebrow">DESAFIO DE VOCABULÁRIO <span>•</span> PORTUGUÊS</p>
+            <h1 id="page-title">Decifre a <span>palavra.</span></h1>
+            <p class="description">Uma palavra. Cinco letras. Cinco tentativas.</p>
+        </section>
+
+        <section class="game-panel" aria-label="Área do jogo Termo">
+            <div class="panel-heading">
+                <div>
+                    <p class="panel-kicker">PALAVRA SECRETA</p>
+                    <h2>Qual é o seu palpite?</h2>
+                </div>
+                <span class="attempt-limit">01 <span>/</span> 05</span>
+            </div>
+            <p class="instructions">Digite uma letra em cada campo e envie sua tentativa.</p>
+            <div id="jogo" aria-live="polite"></div>
+            <div class="legend" aria-label="Legenda das cores">
+                <span><i class="legend-tile correct" aria-hidden="true"></i> Letra certa no lugar certo</span>
+                <span><i class="legend-tile present" aria-hidden="true"></i> Letra presente em outra posição</span>
+                <span><i class="legend-tile absent" aria-hidden="true"></i> Letra não encontrada</span>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <span>FOCO · LÓGICA · INTUIÇÃO</span>
+            <span class="footer-coordinate">BR / 05×05</span>
+        </footer>
+    </main>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
     <script src="termo.js"></script>
 </body>
-
 </html>
